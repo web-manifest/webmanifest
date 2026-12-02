@@ -15,11 +15,11 @@ No dependencies to install; Node.js 18+ is enough.
 
 ```sh
 npm test           # all tests: core, PNG, web (with a local test server), CLI and CommonJS
-npm run build      # regenerates the CommonJS copies in cjs/ from src/
+npm run build      # regenerates cjs/ (CommonJS) and examples/ (sample files) from src/
 npm run ci         # what CI runs: build check + tests
 ```
 
-- Source lives in `src/` as ES modules. **Don't edit `cjs/`**; run `npm run build` after changing `src/`.
+- Source lives in `src/` as ES modules. **Don't edit `cjs/` or `examples/`**; run `npm run build` after changing `src/` or `scripts/build-examples.mjs`.
 - `src/core.js` must stay free of I/O so it runs everywhere. Network code goes in `src/web.js` (global `fetch` only), and Node.js-only code (files, `node:zlib`) in `src/png.js` and `src/node.js`.
 - Every change needs a test. For validator changes, cite the [W3C spec](https://www.w3.org/TR/appmanifest/) or the browser's documentation.
 

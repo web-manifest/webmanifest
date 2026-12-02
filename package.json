@@ -27,12 +27,24 @@
   "sideEffects": false,
   "exports": {
     ".": {
-      "import": { "types": "./src/index.d.ts", "default": "./src/index.js" },
-      "require": { "types": "./src/index.d.cts", "default": "./cjs/index.cjs" }
+      "import": {
+        "types": "./src/index.d.ts",
+        "default": "./src/index.js"
+      },
+      "require": {
+        "types": "./src/index.d.cts",
+        "default": "./cjs/index.cjs"
+      }
     },
     "./node": {
-      "import": { "types": "./src/node.d.ts", "default": "./src/node.js" },
-      "require": { "types": "./src/node.d.cts", "default": "./cjs/node.cjs" }
+      "import": {
+        "types": "./src/node.d.ts",
+        "default": "./src/node.js"
+      },
+      "require": {
+        "types": "./src/node.d.cts",
+        "default": "./cjs/node.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
@@ -52,8 +64,8 @@
     "node": ">=18"
   },
   "scripts": {
-    "build": "node scripts/build-cjs.mjs",
-    "build:check": "node scripts/build-cjs.mjs --check",
+    "build": "node scripts/build-cjs.mjs && node scripts/build-examples.mjs",
+    "build:check": "node scripts/build-cjs.mjs --check && node scripts/build-examples.mjs --check",
     "test": "node --test test/core.test.js test/png.test.js test/web.test.js test/cli.test.js test/cjs.test.cjs",
     "ci": "npm run build:check && npm test"
   }

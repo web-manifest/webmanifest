@@ -19,7 +19,7 @@ and make every icon your app needs from one PNG. One tiny package, no dependenci
 
 **check** · **validate** · **icons** · **generate** · **parse** · **installable** · **CLI** · **no dependencies**
 
-[Command line](#%EF%B8%8F-command-line) · [JavaScript](#-javascript--typescript) · [Icons](#%EF%B8%8F-icons-from-one-png) · [Install checklist](#-the-install-checklist) · [Validation rules](#-validation-rules) · [Contribute](#-contributing) · [Sponsor](#-sponsors)
+[Download](#%EF%B8%8F-download-a-sample-manifest) · [Command line](#%EF%B8%8F-command-line) · [JavaScript](#-javascript--typescript) · [Icons](#%EF%B8%8F-icons-from-one-png) · [Install checklist](#-the-install-checklist) · [Validation rules](#-validation-rules) · [Contribute](#-contributing) · [Sponsor](#-sponsors)
 
 ⭐ **Star this repo** if it helps &nbsp;·&nbsp; 🐞 **[Found a problem?](https://github.com/web-manifest/webmanifest/issues/new?template=bug.yml)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
 
@@ -61,6 +61,26 @@ A web app manifest is a small JSON file that tells browsers how your site behave
 ```
 
 **`manifest.json` or `site.webmanifest`?** Same file, two names. `.webmanifest` is the official extension; `manifest.json` is the older, common one. Browsers read both, and so does this tool.
+
+## ⬇️ Download a sample manifest
+
+No install needed. Download a file, change the example values (name, colors, URLs), and put it in your site's public folder. Every sample passes validation and Chrome's install checks.
+
+| File | What it is | Download |
+|---|---|---|
+| **`site.webmanifest`** | A complete manifest with every recommended field: names, description, colors, icons, screenshots, shortcuts and categories | [View](examples/site.webmanifest) · [⬇ Download](https://raw.githubusercontent.com/web-manifest/webmanifest/main/examples/site.webmanifest) |
+| **`manifest.json`** | The same manifest under the older, common file name | [View](examples/manifest.json) · [⬇ Download](https://raw.githubusercontent.com/web-manifest/webmanifest/main/examples/manifest.json) |
+| **`minimal.webmanifest`** | Only what's needed to be installable | [View](examples/minimal.webmanifest) · [⬇ Download](https://raw.githubusercontent.com/web-manifest/webmanifest/main/examples/minimal.webmanifest) |
+| **`head.html`** | The tags to add to your pages' `<head>` | [View](examples/head.html) · [⬇ Download](https://raw.githubusercontent.com/web-manifest/webmanifest/main/examples/head.html) |
+| **`icons/`** | Sample icons the manifests use: 192, 512, maskable 512, Apple touch icon and `favicon.ico` | [View folder](examples/icons) |
+
+Or from the command line:
+
+```sh
+curl -o site.webmanifest https://raw.githubusercontent.com/web-manifest/webmanifest/main/examples/site.webmanifest
+```
+
+Replace the sample icons with your own: `npx webmanifest icons your-logo.png -o public/icons`. The screenshot paths in the complete sample are placeholders; point them at real screenshots of your app, or remove them.
 
 ## ⌨️ Command line
 
