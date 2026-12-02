@@ -1,6 +1,6 @@
 {
   "name": "webmanifest",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check, validate and generate web app manifests (manifest.json and site.webmanifest). See if any site is installable, and make every PWA icon from one PNG, with no dependencies.",
   "keywords": [
     "webmanifest",
