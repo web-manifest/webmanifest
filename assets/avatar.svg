@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#164e63"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(96 96) scale(5)">
+  <path d="M15 4h25l14 14v38a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#fff"/>
+  <path d="M40 4v10a4 4 0 0 0 4 4h10z" fill="#a5f3fc"/>
+  <rect x="18" y="21" width="14" height="14" rx="4" fill="#0891b2"/>
+  <path d="M25 24.6v5.6M22.4 27.8l2.6 2.6 2.6-2.6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="35" y="22.5" width="11" height="4" rx="2" fill="#0891b2" opacity=".85"/>
+  <rect x="35" y="29.5" width="8" height="4" rx="2" fill="#0891b2" opacity=".6"/>
+  <rect x="18" y="40" width="28" height="4.5" rx="2.25" fill="#0891b2" opacity=".8"/>
+  <rect x="18" y="48" width="20" height="4.5" rx="2.25" fill="#0891b2" opacity=".6"/>
+  </g>
+</svg>

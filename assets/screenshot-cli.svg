@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#083344"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.8">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#020617" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="win"><rect x="80" y="70" width="1240" height="680" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="1400" height="820" fill="url(#bg)"/>
+  <rect width="1400" height="820" fill="url(#glow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="70" width="1240" height="680" rx="14" fill="#0b1120"/>
+  </g>
+  <g clip-path="url(#win)">
+    <rect x="80" y="70" width="1240" height="46" fill="#111a2e"/>
+    <line x1="80" y1="116" x2="1320" y2="116" stroke="#1e293b"/>
+  </g>
+  <rect x="80.5" y="70.5" width="1239" height="679" rx="14" fill="none" stroke="#1e293b"/>
+  <circle cx="108" cy="93" r="7" fill="#ff5f57"/>
+  <circle cx="132" cy="93" r="7" fill="#febc2e"/>
+  <circle cx="156" cy="93" r="7" fill="#28c840"/>
+  <text x="700" y="98" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748b">webmanifest — zsh</text>
+
+  <g font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14.5">
+    <text x="108" y="150" fill="#e2e8f0" xml:space="preserve"><tspan fill="#22d3ee">❯</tspan> npx webmanifest check <tspan fill="#67e8f9">squoosh.app</tspan></text>
+    <text x="108" y="173.5" fill="#94a3b8" xml:space="preserve">https://squoosh.app/</text>
+    <text x="108" y="197" fill="#94a3b8" xml:space="preserve">  Manifest: https://squoosh.app/manifest.json  (HTTP 200, application/json)</text>
+    <text x="108" y="220.5" fill="#e2e8f0" xml:space="preserve">  <tspan fill="#4ade80">✔</tspan> Valid manifest: Squoosh, 2 icons (2 loaded)</text>
+    <text x="108" y="244" fill="#e2e8f0" xml:space="preserve">  <tspan fill="#fbbf24">⚠ 1 warning:</tspan> id</text>
+    <text x="108" y="267.5" fill="#e2e8f0" xml:space="preserve">  <tspan fill="#4ade80">✔ Installable:</tspan> passes all 7 of Chrome's install checks</text>
+    <text x="108" y="303" fill="#e2e8f0" xml:space="preserve"><tspan fill="#22d3ee">❯</tspan> npx webmanifest check <tspan fill="#67e8f9">github.com</tspan></text>
+    <text x="108" y="326.5" fill="#94a3b8" xml:space="preserve">https://github.com/</text>
+    <text x="108" y="350" fill="#94a3b8" xml:space="preserve">  Manifest: https://github.com/manifest.json  (HTTP 200, application/manifest+json)</text>
+    <text x="108" y="373.5" fill="#e2e8f0" xml:space="preserve">  <tspan fill="#4ade80">✔</tspan> Valid manifest: GitHub, 11 icons (11 loaded)</text>
+    <text x="108" y="397" fill="#e2e8f0" xml:space="preserve">  <tspan fill="#fbbf24">⚠ 7 warnings:</tspan> description, theme_color, background_color, id, prefer_related_applications, …</text>
+    <text x="108" y="420.5" fill="#e2e8f0" xml:space="preserve">  <tspan fill="#f87171">✖ Not installable:</tspan> fails 1 of Chrome's 7 install checks</text>
+    <text x="108" y="444" fill="#e2e8f0" xml:space="preserve">    <tspan fill="#f87171">✖</tspan> Does not send users to a native app instead ("prefer_related_applications" is not true)</text>
+    <text x="108" y="479.5" fill="#e2e8f0" xml:space="preserve"><tspan fill="#22d3ee">❯</tspan> npx webmanifest icons <tspan fill="#67e8f9">logo.png</tspan> -o <tspan fill="#67e8f9">public/icons</tspan> --manifest <tspan fill="#67e8f9">public/site.webmanifest</tspan> --name <tspan fill="#67e8f9">Acme</tspan></text>
+    <text x="108" y="503" fill="#e2e8f0" xml:space="preserve"><tspan fill="#4ade80">✔ Wrote 5 icons to public/icons:</tspan> icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png, favicon.ico</text>
+    <text x="108" y="526.5" fill="#e2e8f0" xml:space="preserve"><tspan fill="#4ade80">✔ Wrote public/site.webmanifest</tspan></text>
+    <text x="108" y="550" fill="#94a3b8" xml:space="preserve">Add to &lt;head&gt;:</text>
+    <text x="108" y="573.5" fill="#a5f3fc" xml:space="preserve">&lt;link rel="manifest" href="/site.webmanifest"&gt;</text>
+    <text x="108" y="597" fill="#a5f3fc" xml:space="preserve">&lt;meta name="theme-color" content="#0891b2"&gt;</text>
+    <text x="108" y="620.5" fill="#a5f3fc" xml:space="preserve">&lt;link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"&gt;</text>
+    <text x="108" y="644" fill="#a5f3fc" xml:space="preserve">&lt;link rel="icon" href="/icons/favicon.ico" sizes="48x48"&gt;</text>
+    <text x="108" y="675.5" fill="#e2e8f0"><tspan fill="#22d3ee">❯</tspan> ▍</text>
+  </g>
+</svg>

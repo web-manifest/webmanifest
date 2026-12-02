@@ -1,0 +1,60 @@
+{
+  "name": "webmanifest",
+  "version": "1.0.0",
+  "description": "Check, validate and generate web app manifests (manifest.json and site.webmanifest). See if any site is installable, and make every PWA icon from one PNG, with no dependencies.",
+  "keywords": [
+    "webmanifest",
+    "web-app-manifest",
+    "manifest.json",
+    "site.webmanifest",
+    "pwa",
+    "progressive-web-app",
+    "favicon",
+    "icons",
+    "maskable",
+    "installable",
+    "validator",
+    "generator"
+  ],
+  "homepage": "https://github.com/web-manifest/webmanifest#readme",
+  "bugs": "https://github.com/web-manifest/webmanifest/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/web-manifest/webmanifest.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+      "require": { "types": "./src/index.d.cts", "default": "./cjs/index.cjs" }
+    },
+    "./node": {
+      "import": { "types": "./src/node.d.ts", "default": "./src/node.js" },
+      "require": { "types": "./src/node.d.cts", "default": "./cjs/node.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./cjs/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "webmanifest": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build-cjs.mjs",
+    "build:check": "node scripts/build-cjs.mjs --check",
+    "test": "node --test test/core.test.js test/png.test.js test/web.test.js test/cli.test.js test/cjs.test.cjs",
+    "ci": "npm run build:check && npm test"
+  }
+}

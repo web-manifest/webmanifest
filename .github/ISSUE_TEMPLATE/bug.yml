@@ -1,0 +1,30 @@
+name: 🐞 Wrong result or bug
+description: A manifest is validated wrongly, icons look wrong, or something breaks
+title: 'Bug: '
+labels: ['bug']
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Website or manifest URL
+      description: The site or file you used, if public.
+      placeholder: https://example.com/site.webmanifest
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or code you ran
+      render: sh
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: If a browser disagrees, say which browser and what Chrome DevTools (Application > Manifest) shows.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of "npm ls webmanifest" and "node -v".
