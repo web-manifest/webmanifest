@@ -242,7 +242,7 @@ webmanifest is free and always will be. It's part of the [AI Bots DB](https://ai
 | **[robots-dot-txt](https://github.com/robots-dot-txt/robots.txt)** | Tell crawlers what they may **visit** |
 | **[llms-dot-txt](https://github.com/llms-dot-txt/llms-txt)** | Tell AI assistants what to **read** |
 | **[AI Bots DB](https://github.com/ai-bots-db/ai-bots-db)** | Know **which** AI bots visit, and block the ones you don't want |
-| **[user-agents.txt](https://github.com/user-agents-txt/user.agents.txt)** | Recognize **every** kind of bot in your traffic |
+| **[user-agents.txt](https://github.com/user-agents-txt/user-agents.txt)** | Recognize **every** kind of bot in your traffic |
 
 ## License
 
